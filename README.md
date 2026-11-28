@@ -11,7 +11,6 @@ Originally developed as part of the freeCodeCamp **Random Quote Machine** challe
 - HTTP-based API response.
 - Dynamic port configuration through environment variables.
 - Cross-Origin Resource Sharing (CORS) headers.
-- Heroku deployment support.
 
 ## Technology Stack
 
